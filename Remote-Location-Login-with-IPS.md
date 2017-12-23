@@ -1,5 +1,3 @@
-Remote Location Login with IPS
-
 The Clai ACP can be connected to different Forum Types in order to sign in through them. This is particularly useful if you want to assign ACP access based on forum user groups.
 There are 3 basic configuration methods:
 
