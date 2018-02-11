@@ -4,7 +4,7 @@ Welcome to the acp-java wiki!
 
 ### Installation instructions
 * config.json (TBD)
-* nginx example config (TBD)
+* [nginx example config](https://github.com/acp-bundle/acp-java/wiki/nginx-example-config)
 * apache example config (TBD)
 * adding and editing user (TBD)
 
