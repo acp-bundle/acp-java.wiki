@@ -1,0 +1,1 @@
+1st, download and install [this plugin](https://xenforo.com/community/resources/bd-api.1732/)
