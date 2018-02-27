@@ -9,7 +9,7 @@ Welcome to the acp-java wiki!
 * adding and editing user (TBD)
 
 ### The access system
-* remote and local user(groups) [with IPS](https://github.com/acp-bundle/acp-java/wiki/Remote-Location-Login-with-IPS)
+* remote and local user(groups) [with IPS](https://github.com/acp-bundle/acp-java/wiki/Remote-Location-Login-with-IPS) [with Xenforo](https://github.com/acp-bundle/acp-java/wiki/Remote-Location-Login-with-Xenforo)
 * modules and suggested access (TBD)
 
 ### Modules
